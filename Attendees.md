@@ -5,7 +5,7 @@
 * [Dagfinn (Ilmari) Mannsåker](/ilmari)
 * [Dave Mitchell]
 * [Dominic Hargreaves](/jmdh)
-* [Eric Herman]
+* [Eric Herman](/ericherman)
 * [Gonzalo Diethelm](gonzus)
 * [Jim Keenan](/jkeenan)
 * [Karl Williamson](khwilliamson)
