@@ -15,7 +15,7 @@
 * Niko Tyni
 * Sawyer X
 * Stevan Little
-* [[Todd Rinaldo][/toddr]]
+* [[Todd Rinaldo](/toddr)]
 * Tux (H. Brand Merijn)
 * Vikentiy Fusenov
 * Yves Orton
