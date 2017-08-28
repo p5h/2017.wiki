@@ -9,6 +9,9 @@ Please sort by arrival time, so we can see who could travel together.
 
 ## Wednesday, October 11th (arrival time)
 
+* (/toddr)
+
+
 # Departures
 
 ## Sunday, October 15th (departure time)
