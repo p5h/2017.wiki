@@ -9,7 +9,7 @@ Please sort by arrival time, so we can see who could travel together.
 
 ## Wednesday, October 11th (arrival time)
 
-* (/toddr)
+* [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 AMS 09:20 
 
 
 # Departures
@@ -17,3 +17,4 @@ Please sort by arrival time, so we can see who could travel together.
 ## Sunday, October 15th (departure time)
 
 ## Monday, October 16th (departure time)
+* [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 AMS 11:05
