@@ -7,7 +7,7 @@
 * [Dominic Hargreaves](/jmdh)
 * [Eric Herman]
 * [Gonzalo Diethelm](gonzus)
-* [Jim Keenan]
+* [Jim Keenan](/jkeenan)
 * [Karl Williamson](khwilliamson)
 * [Leon Timmermans](/leont)
 * [Lukas Mai (mauke)](mauke)
