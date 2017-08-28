@@ -11,11 +11,11 @@
 * Karl Williamson
 * Leon Timmermans
 * Lukas Mai (mauke)
-* Nicolas (Atoomic) Rochelemagne
+* [Nicolas Rochelemagne](/atoomic)
 * Niko Tyni
 * Sawyer X
 * Stevan Little
 * [Todd Rinaldo](/toddr)
-* Tux (H. Brand Merijn)
+* [Tux (H. Brand Merijn)](/tux)
 * Vikentiy Fusenov
 * Yves Orton
