@@ -1,6 +1,6 @@
 Landing page for 2017 Hackathon
 
-* [Attendees]
+* [[Attendees]]
 * [Budget]
 * [Travel Details]
 * [Catering]
