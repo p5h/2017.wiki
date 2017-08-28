@@ -1,21 +1,21 @@
-* Ævar
-* Aaron Crane
-* Abigail
-* Brian Fraser
-* Dagfinn (Ilmari) Mannsåker
-* Dave Mitchell
-* Dominic Hargreaves
-* Eric Herman
-* Gonzalo Diethelm
-* Jim Keenan
-* Karl Williamson
-* Leon Timmermans
-* Lukas Mai (mauke)
+* [Ævar](/avar)
+* [Aaron Crane](/arc)
+* [Abigail](/abigail)
+* [Brian Fraser](/hugmeir)
+* [Dagfinn (Ilmari) Mannsåker](/ilmari)
+* [Dave Mitchell]
+* [Dominic Hargreaves](/jmdh)
+* [Eric Herman]
+* [Gonzalo Diethelm](gonzus)
+* [Jim Keenan]
+* [Karl Williamson](khwilliamson)
+* [Leon Timmermans](/leont)
+* [Lukas Mai (mauke)](mauke)
 * [Nicolas Rochelemagne](/atoomic)
-* Niko Tyni
-* Sawyer X
-* Stevan Little
+* [Niko Tyni](/ntyni)
+* [Sawyer X](/xsawyerx)
+* [Stevan Little](/stevan)
 * [Todd Rinaldo](/toddr)
 * [Tux (H. Brand Merijn)](/tux)
-* Vikentiy Fusenov
-* Yves Orton
+* [Vikentiy Fusenov](/vickenty)
+* [Yves Orton](/demerphq)
