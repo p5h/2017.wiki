@@ -10,7 +10,7 @@
 * [Jim Keenan (kid51)](/jkeenan)
 * [Karl Williamson](khwilliamson)
 * [Leon Timmermans](/leont)
-* [Lukas Mai (mauke)](mauke)
+* [Lukas Mai (mauke)](/mauke)
 * [Nicolas Rochelemagne](/atoomic)
 * [Niko Tyni](/ntyni)
 * [Sawyer X](/xsawyerx)
