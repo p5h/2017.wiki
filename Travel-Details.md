@@ -9,11 +9,12 @@ Please sort by arrival time, so we can see who could travel together.
 
 ## Wednesday, October 4 (arrival time)
 
-* [Jim Keenan](/jkeenan) DL Flight 42 BRU 09:15; travel in Belgium and Netherlands until Wed Oct 11
+* [Jim Keenan](/jkeenan) DL Flight 42 🛬 BRU 09:15; travel in Belgium and Netherlands until Wed Oct 11
 
 ## Wednesday, October 11th (arrival time)
 
-* [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 AMS 09:20 
+* [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 🛬 AMS 09:20
+* [Lukas Mai](/mauke) ICE 124 🚄 Amsterdam Centraal 17:28
 
 
 # Departures
@@ -21,5 +22,6 @@ Please sort by arrival time, so we can see who could travel together.
 ## Sunday, October 15th (departure time)
 
 ## Monday, October 16th (departure time)
-* [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 AMS 11:05
-* [Jim Keenan](/jkeenan) DL Flight 49 AMS 13:10
+* [Lukas Mai](/mauke) ICE 123 🚄 Amsterdam Centraal 10:37
+* [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 🛫 AMS 11:05
+* [Jim Keenan](/jkeenan) DL Flight 49 🛫 AMS 13:10
