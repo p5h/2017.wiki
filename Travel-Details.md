@@ -15,6 +15,7 @@ Please sort by arrival time, so we can see who could travel together.
 
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 🛬 AMS 09:20
 * [Lukas Mai](/mauke) ICE 124 🚄 Amsterdam Centraal 17:28
+* [Dominic Hargreaves](/jmdh) KL 1028 🚄 AMS 23:10
 
 
 # Departures
@@ -25,3 +26,4 @@ Please sort by arrival time, so we can see who could travel together.
 * [Lukas Mai](/mauke) ICE 123 🚄 Amsterdam Centraal 10:37
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 🛫 AMS 11:05
 * [Jim Keenan](/jkeenan) DL Flight 49 🛫 AMS 13:10
+* [Dominic Hargreaves](/jmdh) KL 1021 🚄 AMS 15:50
