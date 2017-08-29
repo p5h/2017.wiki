@@ -185,3 +185,16 @@ a discussion of:
 - Have there been non-security benefits from working on the fuzzing reports?
 - How much time and effort does working on the fuzzing reports require?  Is that
 work sustainable and does it detract from other things we need to work on?
+
+# Need for t/porting/customised.t and improvements to sync-with-cpan
+
+(proposed by [Dominic Hargreaves](/jmdh))
+
+This is a frequent source of pain when maintaining perl packaging as it's an extra step whenever a dual-live module is touched. Can we eliminate the need to maintain `t/porting/customized.dat`? For Debian, all the information about deviations from upstream (= p5p in this context) is recorded by git. Why can't the same be true for p5p -> CPAN?
+
+The description of this test says:
+
+> customized.t checks that files listed in C<Maintainers.pl> that have been C<CUSTOMIZED>
+> are not accidentally overwritten by CPAN module updates.
+
+My understanding is that this is used by the `sync-with-cpan` tool which then uses it as a poor man's merge tool. However that tool also assumes we're running from a git checkout, so it would be a fairly straightforward task to rewrite this tool to use git for merging, which will hopefull make everyone's life easier (both Debian maintainers, and anyone running `sync-with-cpan`. Would this be a change others would feel happy with? Are there other uses for t/porting/customised.dat?
