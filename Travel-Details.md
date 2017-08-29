@@ -7,6 +7,10 @@ See the venue page for information about the venue.
 
 Please sort by arrival time, so we can see who could travel together.
 
+## Wednesday, October 4 (arrival time)
+
+* [Jim Keenan](/jkeenan) DL Flight 42 BRU 09:15; travel in Belgium and Netherlands until Wed Oct 11
+
 ## Wednesday, October 11th (arrival time)
 
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 AMS 09:20 
@@ -18,3 +22,4 @@ Please sort by arrival time, so we can see who could travel together.
 
 ## Monday, October 16th (departure time)
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 AMS 11:05
+* [Jim Keenan](/jkeenan) DL Flight 49 AMS 13:10
