@@ -24,3 +24,7 @@ The description of this test says:
 > are not accidentally overwritten by CPAN module updates.
 
 My understanding is that this is used by the `sync-with-cpan` tool which then uses it as a poor man's merge tool. However that tool also assumes we're running from a git checkout, so it would be a fairly straightforward task to rewrite this tool to use git for merging, which will hopefull make everyone's life easier (both Debian maintainers, and anyone running `sync-with-cpan`. Would this be a change others would feel happy with? Are there other uses for t/porting/customised.dat?
+
+# Can Our Locales Handling Be Used in Perl 5 Advocacy?
+
+See separate page: [[Can Our Locales Handling Be Used in Perl 5 Advocacy?]]; proposed by [Jim Keenan](/jkeenan)
