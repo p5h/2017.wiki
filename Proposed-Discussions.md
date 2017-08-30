@@ -4,9 +4,13 @@ Technically we'll have Representatives from the following distros: Debian, cPane
 
 I [(Todd)](/toddr) for one would like to see a presentation then discussion about what patches these distros apply and why. Maybe also a explanation discussion of configuration options during build. My feel is that this might help porters with planning, etc.
 
-* [[What Can We Do to Reduce Obstacles to the Use of Perl 5?]]
+# What Can We Do to Reduce Obstacles to the Use of Perl 5?
 
-* [[Primer on Security and Value of Fuzzing]]
+See separate page: [[What Can We Do to Reduce Obstacles to the Use of Perl 5?]]; proposed by [Jim Keenan](/jkeenan)
+
+# Primer on Security and Value of Fuzzing
+
+See separate page: [[Primer on Security and Value of Fuzzing]]; proposed by [Jim Keenan](/jkeenan)
 
 # Need for t/porting/customised.t and improvements to sync-with-cpan
 
