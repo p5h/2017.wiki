@@ -4,6 +4,7 @@ Technically we'll have Representatives from the following distros: Debian, cPane
 
 I [(Todd)](/toddr) for one would like to see a presentation then discussion about what patches these distros apply and why. Maybe also a explanation discussion of configuration options during build. My feel is that this might help porters with planning, etc.
 
+* [[What Can We Do to Reduce Obstacles to the Use of Perl 5?]]
 
 # What Can We Do to Reduce Obstacles to the Use of Perl 5?
 
