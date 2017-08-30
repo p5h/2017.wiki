@@ -6,6 +6,8 @@ I [(Todd)](/toddr) for one would like to see a presentation then discussion abou
 
 * [[What Can We Do to Reduce Obstacles to the Use of Perl 5?]]
 
+* [[Primer on Security and Value of Fuzzing]]
+
 # Primer on Security and Value of Fuzzing
 
 By [Jim Keenan](/jkeenan)
