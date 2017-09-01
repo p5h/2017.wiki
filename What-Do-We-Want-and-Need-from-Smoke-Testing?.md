@@ -24,9 +24,15 @@ Let's start by noting what we used to have but have no longer.
 
 ## What We Have Right Now
 
-Right now we mainly rely on Test-Smoke-based smoke-testing rigs maintained by a variety of individuals.  You can search reports at either [http://perl.develop-help.com/?b=blead](http://perl.develop-help.com/?b=blead) or [http://perl5.test-smoke.org/search](http://perl5.test-smoke.org/search).  Tony Cook and Tux are the stand-out contributors here.
+Right now we mainly rely on Test-Smoke-based smoke-testing rigs maintained by
+a variety of individuals.  You can search reports at either
+[develop-help.com](http://perl.develop-help.com/?b=blead) or [test-smoke.org](http://perl5.test-smoke.org/search).  Tony Cook and Tux are the stand-out contributors here.
 
-Until recently the overwhelming majority of smoke-test reports came from Linux; the majority still do.  As I discussed in my TPC::NA talk in June ([http://thenceforward.net/perl/tpc/TPC-NA-2017/p5-codebase-health.pdf](http://thenceforward.net/perl/tpc/TPC-NA-2017/p5-codebase-health.pdf) or [http://thenceforward.net/perl/tpc/TPC-NA-2017/slides/](http://thenceforward.net/perl/tpc/TPC-NA-2017/slides/)), the risk inherent in this became apparent in 2016 once I set up VMs on my laptop running two versions of FreeBSD.  New code in blead that had been testing perfectly well on Linux for five months experienced difficult-to-correct failures on FreeBSD.
+Until recently the overwhelming majority of smoke-test reports came from
+Linux; the majority still do.  As I discussed in my TPC::NA talk in June
+([How Do We Assess and Maintain the Health of the Perl 5
+Codebase?](http://thenceforward.net/perl/tpc/TPC-NA-2017/p5-codebase-health.pdf)
+or [slides](http://thenceforward.net/perl/tpc/TPC-NA-2017/slides/)), the risk inherent in this became apparent in 2016 once I set up VMs on my laptop running two versions of FreeBSD.  New code in blead that had been testing perfectly well on Linux for five months experienced difficult-to-correct failures on FreeBSD.
 
 In that TPC talk I encouraged people to set up smoke-testing rigs on a wider variety of operating systems.  Much to my surprise, some people actually did just that!  I particularly want to cite the efforts of Carlos Guevara, who now submits reports for three different versions of FreeBSD, three different versions of Linux, NetBSD and OpenBSD.
 
