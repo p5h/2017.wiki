@@ -28,3 +28,7 @@ My understanding is that this is used by the `sync-with-cpan` tool which then us
 # Can Our Locales Handling Be Used in Perl 5 Advocacy?
 
 See separate page: [[Can Our Locales Handling Be Used in Perl 5 Advocacy?]]; proposed by [Jim Keenan](/jkeenan)
+
+# What Do We Want and Need from Smoke-Testing?
+
+See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by [Jim Keenan](/jkeenan)
