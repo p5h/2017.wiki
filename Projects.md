@@ -2,8 +2,6 @@ Please add your name to any items you're interested in.
 
 # COW
 
-# Small PVs
-
 # Configure
 
 - [Lukas Mai](/mauke)
@@ -11,3 +9,5 @@ Please add your name to any items you're interested in.
 # OP checkers
 
 - [Lukas Mai](/mauke)
+
+# Small PVs
