@@ -2,7 +2,9 @@
 
 Technically we'll have Representatives from the following distros: Debian, cPanel, Booking. I'm not sure who else maintains a distro of sorts.
 
-I [(Todd)](/toddr) for one would like to see a presentation then discussion about what patches these distros apply and why. Maybe also a explanation discussion of configuration options during build. My feel is that this might help porters with planning, etc.
+I [(Todd)](/toddr) for one would like to see a presentation then discussion about what patches these distros apply and why. Maybe also a explanation discussion of configuration options during build. My feel is that this might help porters with planning, etc. Agreed, I can talk about this from the Debian perspective --[Dom](/jmdhox)
+
+A review of bugs received by distros and how to manage them would be useful (eg Debian has nearly 200 open bugs on the perl package and it's not clear whether we are managing them in the most useful way).
 
 # What Can We Do to Reduce Obstacles to the Use of Perl 5?
 
