@@ -46,3 +46,7 @@ See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by
 - bus factor, available tuits
 
 - what is our status regarding upstream dist
+
+# Do We Need a Tertiary Test Suite?
+
+See separate page: [[Do We Need a Tertiary Test Suite?]]; proposed by [Jim Keenan](/jkeenan)
