@@ -1,6 +1,6 @@
 Landing page for 2017 Hackathon
 
-# Conference Planing
+# Conference Planning
 
 * [[Attendees]]
 * [[Budget]]
