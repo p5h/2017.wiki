@@ -3,6 +3,7 @@ Landing page for 2017 Hackathon
 # Conference Planning
 
 * [[Attendees]]
+* [[Venue]]
 * [[Budget]]
 * [[Catering]]
 * [[Travel Details]]
