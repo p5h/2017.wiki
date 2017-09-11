@@ -50,3 +50,23 @@ See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by
 # Do We Need a Tertiary Test Suite?
 
 See separate page: [[Do We Need a Tertiary Test Suite?]]; proposed by [Jim Keenan](/jkeenan)
+
+# Reproducible builds
+
+(proposed by [Niko Tyni](/ntyni)
+
+Perl currently embeds information about the build environment,
+including at least the build time, the host name and the kernel
+version. While some of these can be useful information in bug
+reports, they hinder bit-by-bit reproducibility of the generated
+binaries between separate builds with the same toolchain (see
+[https://reproducible-builds.org/]reproducible-builds.org .)
+
+The Debian perl packaging is currently overriding most of this embedded
+information to hardcoded values. It might be useful to have a short
+discussion about which of them are considered important and whether
+some of them could perhaps be dropped altogether.
+
+A concrete, if smallish, actual hacking task might be implementing
+[https://reproducible-builds.org/specs/source-date-epoch/]SOURCE_DATE_EPOCH
+support for cf_time.
