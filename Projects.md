@@ -14,6 +14,6 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 
 - [Lukas Mai](/mauke)
 
-# Small PVs
+# Short PVs
 
 - [Todd Rinaldo](/toddr)
