@@ -73,3 +73,7 @@ To be discussed.
 ## Would It Be Worth the Effort?
 
 To be discussed.
+
+## Bonus: how can we improve the primary and secondary test suite ?
+
+To be discussed.
