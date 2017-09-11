@@ -1,5 +1,4 @@
 # Travel
-See the [[Venue]] page for information about the venue.
 
 The conference runs from October 12-15 (inclusive).
 
