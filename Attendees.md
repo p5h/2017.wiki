@@ -2,7 +2,7 @@
 * [Aaron Crane](/arc)
 * [Abigail](/abigail)
 * [Brian Fraser](/hugmeir)
-* [Dagfinn (Ilmari) Mannsåker](/ilmari)
+* [Dagfinn Ilmari Mannsåker](/ilmari)
 * [Dave Mitchell]
 * [Dominic Hargreaves](/jmdh)
 * [Eric Herman](/ericherman)
