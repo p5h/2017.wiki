@@ -7,6 +7,7 @@ Please add your name to any items you're interested in.
 # Configure
 
 - [Lukas Mai](/mauke)
+- [Niko Tyni](/ntyni), particularly cross compiling
 
 # OP checkers
 
