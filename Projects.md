@@ -1,4 +1,5 @@
-Please add your name to any items you're interested in.
+Please add your name to any items you're interested in,
+also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-Discussions).
 
 # Building a better COW
 
