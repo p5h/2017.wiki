@@ -51,7 +51,7 @@ See separate page: [the situation with Configure and metaconfig maintenance](htt
 
 # Devel::PPPort
 
-proposed by [Karl Williamson]
+proposed by [Karl Williamson](/khwilliamson)
 
 # Do We Need a Tertiary Test Suite?
 
