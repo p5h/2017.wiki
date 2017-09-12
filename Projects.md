@@ -17,3 +17,4 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 # Short PVs
 
 - [Todd Rinaldo](/toddr)
+- [Nicolas R.](/atoomic)
