@@ -14,5 +14,7 @@ A face-to-face discussion would be helpful for me at least.
 For some not-so-light background reading see
 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=762638
+
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=775940
+
 https://rt.perl.org/Public/Bug/Display.html?id=124326
