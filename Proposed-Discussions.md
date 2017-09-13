@@ -61,21 +61,44 @@ See separate page: [[Do We Need a Tertiary Test Suite?]]; proposed by [Jim Keena
 
 (proposed by [Niko Tyni](/ntyni)
 
-Perl currently embeds information about the build environment,
-including at least the build time, the host name and the kernel
-version. While some of these can be useful information in bug
-reports, they hinder bit-by-bit reproducibility of the generated
-binaries between separate builds with the same toolchain (see
-<https://reproducible-builds.org/>.)
+The Perl build currently stores information about the build
+environment, including at least the build time, the host name and
+the kernel version. While some of these can be useful information
+in bug reports, they hinder bit-by-bit reproducibility of the
+build results between separate builds with the same toolchain (see
+<https://reproducible-builds.org/> for some background.)
 
-The Debian perl packaging is currently overriding most of this embedded
-information to hardcoded values. It might be useful to have a short
-discussion about which of them are considered important and whether
-some of them could perhaps be dropped altogether.
+The things we have identified so far are
 
-A concrete, if smallish, actual hacking task might be implementing
+* perl.c uses __DATE__ and __TIME__ for the "Compiled at" information by default
+
+* Config.pm / Config_heavy.pl store 'date' output as cf_time
+
+* Config.pm / Config_heavy.pl store hostname and kernel information in myuname, myhostname and mydomainname
+
+* Config.pm / Config_heavy.pl store user name and email address in cf_by, cf_email and perladmin
+
+* LOCALTIME_{MIN,MAX} in config.h are affected by $ENV{TZ} (probably a bug?)
+
+It might be useful to have a short discussion about whether all of these
+are still considered important/useful, or if some of them could perhaps
+be dropped.
+
+The Debian perl packaging is currently overriding all of these to
+hardcoded values during the build. While that's OK-ish for our purposes,
+some of them could be easier to override. Documentation about this might
+be useful for other distributions that might be interested in bit-by-bit
+reproducibility,
+
+Faking the kernel version seems somewhat cheap. Could/should we rather
+replace it with something like "(n/a)", or is something expected to be
+parsing the contents of $Config{myuname} ?
+
+It would be nice if the build honoured the
 [SOURCE_DATE_EPOCH](https://reproducible-builds.org/specs/source-date-epoch/)
-support for cf_time.
+environment variable, as this has quickly become a standard solution for
+the build timestamps. Implementing this could be a concrete, if smallish,
+actual hacking task.
 
 # Short PVs
 
