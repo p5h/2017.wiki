@@ -49,6 +49,9 @@ See separate page: [the situation with Configure and metaconfig maintenance](htt
 
 - what is our status regarding upstream dist
 
+- make test pass (twice)
+  after a make test, all passes and the commit(s) is/are pushed. Then the test fails on uconfig. What can we change to ease that situation
+
 # Devel::PPPort
 
 proposed by [Karl Williamson](/khwilliamson)
