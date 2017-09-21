@@ -13,6 +13,7 @@ Please sort by arrival time, so we can see who could travel together.
 ## Wednesday, October 11th (arrival time)
 
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 🛬 AMS 09:20
+* [Ilmari](/ilmari) Thalys 9397 🚄 Amsterdam Centraal 16:42
 * [Lukas Mai](/mauke) ICE 124 🚄 Amsterdam Centraal 17:28
 * [Niko Tyni](/ntyni) KL 1170 🛬 AMS 19:45
 * [Dominic Hargreaves](/jmdh) KL 1028 🛬 AMS 23:10
@@ -24,6 +25,7 @@ Please sort by arrival time, so we can see who could travel together.
 ## Monday, October 16th (departure time)
 * [Lukas Mai](/mauke) ICE 123 🚄 Amsterdam Centraal 10:37
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 🛫 AMS 11:05
+* [Ilmari](/ilmari) Thalys 9346 🚄 Amsterdam Centraal 12:17
 * [Jim Keenan](/jkeenan) DL Flight 49 🛫 AMS 13:10
 * [Niko Tyni](/ntyni) KL 1169 🛫 AMS 14:00
 * [Dominic Hargreaves](/jmdh) KL 1021 🛫 AMS 15:50
