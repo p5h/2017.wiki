@@ -105,25 +105,31 @@ actual hacking task.
 
 # Short PVs
 
-based on David Mitchell idea from commit ef06c870d41
+based on David Mitchell idea from commit ef06c870d41 / reworked as fd41e6e9dfd3
 
-    implement SVt_SHPVs
+    add SHORT PVs
 
-    Proof-of-concept:
+    This commit adds an option for storing small strings (<16 bytes on a
+    64-bit system) directly in the XPV body of an SV.
 
-    Use the  sv_any and sv_u fields of an SV head to directly store
-    a short (<=14 chars + '\0' on 64-bit system) string, dispensing with
-    the need for an SV body or mallocing a PVX buffer.
+    It's still work-in-progress. It passes all tests, but could probably
+    benefit from optimisation work.
 
-    The current status is that miniperl compiles and can handle simple
-    programs containing simple strings, but asserts/crashes on anything complex.
+    It's not enabled by default: perl must be built with the new cpp define
+    -DPERL_COPY_ON_WRITE3.
 
-    Currently it only works on 64-bit platforms, due to the buffer size in
-    SvSHPV_size being hard-coded.
+    As the name implies, this commit is the first part of what's intended to
+    be a revamp of the COW implementation (COW1 was Nicholas's, COW2 was
+    sprout's; this is COW3).
 
-    The next major thing to do would be to replace all the direct PVX
-    allocation code in the core, i.e. uses of SvPV_free() and SvPV_set().
+    The main things this commit does is:
 
+    1) Adds an extra pointer-sized field to the XPV structure and all those SV
+       types which inherit from it; so there's now (xpv_cur,xpv_len,extra)
+       instead of just (xpv_cur,xpv_len) in every string-capable body type.
+
+    2) Adds a new SV flag, SVf_SHORTPV, which indicates that the string is
+       stored directly in the body.
     But code like
 
         sv = (... an SVt_SHPV SV...);
