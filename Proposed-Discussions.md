@@ -62,7 +62,7 @@ See separate page: [[Do We Need a Tertiary Test Suite?]]; proposed by [Jim Keena
 
 # Reproducible builds
 
-(proposed by [Niko Tyni](/ntyni)
+proposed by [Niko Tyni](/ntyni)
 
 The Perl build currently stores information about the build
 environment, including at least the build time, the host name and
@@ -102,6 +102,8 @@ It would be nice if the build honoured the
 environment variable, as this has quickly become a standard solution for
 the build timestamps. Implementing this could be a concrete, if smallish,
 actual hacking task.
+
+(Here is a link to a discussion of reproducible builds within the BSD world:  [Christos Zoulas  on NetBSD fully reproducible builds](https://blog.netbsd.org/tnf/entry/netbsd_fully_reproducible_builds).)
 
 # Short PVs
 
