@@ -53,13 +53,14 @@ See separate page: [the situation with Configure and metaconfig maintenance](htt
   after a make test, all passes and the commit(s) is/are pushed. Then the test fails on uconfig. What can we change to ease that situation
 
 - fix g++ failures for not-longdouble builds:
-
+```
      v5.27.3-30-g011c35bc25  Configuration (common) -Dcc=g++
      ----------- ---------------------------------------------------------
      F F F F F F 
      O O O O O O -Duse64bitall -Duselongdouble
      F F F F F F -Duseithreads
      O O O O O O -Duseithreads -Duse64bitall -Duselongdouble
+```
 
 # Devel::PPPort
 
