@@ -7,6 +7,7 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 
 # Configure
 
+- [Tux](/tux)
 - [Lukas Mai](/mauke)
 - [Niko Tyni](/ntyni), particularly cross compiling
 
