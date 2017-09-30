@@ -54,12 +54,12 @@ See separate page: [the situation with Configure and metaconfig maintenance](htt
 
 - fix g++ failures for not-longdouble builds:
 
-    v5.27.3-30-g011c35bc25  Configuration (common) -Dcc=g++
-    ----------- ---------------------------------------------------------
-    F F F F F F 
-    O O O O O O -Duse64bitall -Duselongdouble
-    F F F F F F -Duseithreads
-    O O O O O O -Duseithreads -Duse64bitall -Duselongdouble
+     v5.27.3-30-g011c35bc25  Configuration (common) -Dcc=g++
+     ----------- ---------------------------------------------------------
+     F F F F F F 
+     O O O O O O -Duse64bitall -Duselongdouble
+     F F F F F F -Duseithreads
+     O O O O O O -Duseithreads -Duse64bitall -Duselongdouble
 
 # Devel::PPPort
 
