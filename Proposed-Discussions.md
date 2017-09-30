@@ -1,6 +1,6 @@
 # Distros
 
-Technically we'll have Representatives from the following distros: Debian, cPanel, Booking. I'm not sure who else maintains a distro of sorts.
+Technically we'll have Representatives from the following distros: Debian, cPanel, Booking. I'm not sure who else maintains a distro of sorts. ([Tux](/tux) does/did maintain HP-UX distro's [here](http://mirrors.develooper.com/hpux/downloads.html))
 
 I [(Todd)](/toddr) for one would like to see a presentation then discussion about what patches these distros apply and why. Maybe also a explanation discussion of configuration options during build. My feel is that this might help porters with planning, etc. Agreed, I can talk about this from the Debian perspective --[Dom](/jmdhox) +1 from [Niko](/ntyni)
 
