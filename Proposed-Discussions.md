@@ -97,7 +97,7 @@ It might be useful to have a short discussion about whether all of these
 are still considered important/useful, or if some of them could perhaps
 be dropped.
 
-[Tux](/tux): Maybe the approach in [https://metacpan.org/release/Config-Perl-V|Config::Perl::V] is helpful
+[Tux](/tux): Maybe the approach in [Config::Perl::V](https://metacpan.org/release/Config-Perl-V) is helpful
 
 The Debian perl packaging is currently overriding all of these to
 hardcoded values during the build. While that's OK-ish for our purposes,
