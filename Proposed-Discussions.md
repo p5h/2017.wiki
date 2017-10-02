@@ -39,6 +39,8 @@ See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by
 
 See separate page: [the situation with Configure and metaconfig maintenance](https://github.com/p5h/2017/wiki/the-situation-with-Configure-and-metaconfig-maintenance); proposed by [Dominic Hargreaves](/dom)
 
+See [Configure]
+
 - Thread safety: _r funtions and detection
 
 - cross-compiling
