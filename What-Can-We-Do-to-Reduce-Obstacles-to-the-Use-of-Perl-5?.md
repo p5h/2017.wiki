@@ -48,11 +48,11 @@ to be judged by others -- and some suggestions for additional research.
     As far back as 2001 we acknowledged that Perl 5 did not run on the JVM.
     Granted, the JVM may not have been very good in those days.  But (a) that
     didn't stop Python and other languages from being ported to the JVM; and (b)
-    the JVM improved.  ([https://en.wikipedia.org/wiki/List\_of\_JVM\_languages](https://en.wikipedia.org/wiki/List_of_JVM_languages))
+    the JVM improved.  ([List of JVM languages on Wikipedia](https://en.wikipedia.org/wiki/List_of_JVM_languages))
 
     To the best of my knowledge Perl 5 does not run on the LLVM, even though other
     high-level dynamic languages have been ported to that technology
-    ([https://en.wikipedia.org/wiki/LLVM](https://en.wikipedia.org/wiki/LLVM)).
+    ([LLVM on Wikipedia](https://en.wikipedia.org/wiki/LLVM)).
 
     It is certainly fair for technological decision-makers to ask, "Why should we
     consider your language when your long-term rivals can run on these VMs and you
@@ -61,8 +61,8 @@ to be judged by others -- and some suggestions for additional research.
 - Perl 5 does not run in browsers
 
     Though there will certainly be competition for Javascript in this area in the
-    future -- cf. Randal L Schwartz's talk at TPC-NA-2017 about Google's use of
-    Dart ([https://www.youtube.com/watch?v=cDMMF\_b7Kbs](https://www.youtube.com/watch?v=cDMMF_b7Kbs))
+    future -- cf. [Randal L Schwartz's talk at TPC-NA-2017 about Google's use of
+    Dart](https://www.youtube.com/watch?v=cDMMF_b7Kbs)
     \-- Perl 5 is likely to have no role in this competition.
 
 Assuming that the observations above are true, Perl 5's niche will continue to
@@ -97,7 +97,7 @@ in my role as maintainer of File-Path).  Second, cPanel acknowledges that it
 heavily customizes the perl they use and that there are areas (e.g., `B`)
 where they want specific improvements in the core and are willing to
 contribute to such improvements
-([https://rt.perl.org/Ticket/Display.html?id=130087](https://rt.perl.org/Ticket/Display.html?id=130087)).
+([RT 130087](https://rt.perl.org/Ticket/Display.html?id=130087)).
 
 But apart from these two organizations, do we know what our major users want?
 Do we know why even they might not choose to use Perl 5 for new projects?
@@ -128,7 +128,7 @@ decision-makers -- usually, but not always, CTOs -- about:
 - What could persuade them to use more Perl 5 in the future, especially
 for new projects.
 
-Here is a gist containing critical comments on the state of Perl 5 from a veteran Perl user: [https://gist.github.com/jkeenan/91bcc192b0d638c62368ce97e11cad90](https://gist.github.com/jkeenan/91bcc192b0d638c62368ce97e11cad90)
+Here is a gist containing critical comments on the state of Perl 5 from a veteran Perl user: [Feedback from a veteran Perl user for discussion at 2017 Perl 5 Core Hackathon](https://gist.github.com/jkeenan/91bcc192b0d638c62368ce97e11cad90)
 
 I concede that even if we had this feedback from major users and had the core
 evolve to respond to that feedback, it might be too late for us to recover
