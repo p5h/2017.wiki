@@ -39,30 +39,7 @@ See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by
 
 See separate page: [the situation with Configure and metaconfig maintenance](https://github.com/p5h/2017/wiki/the-situation-with-Configure-and-metaconfig-maintenance); proposed by [Dominic Hargreaves](/dom)
 
-See [[Configure]]
-
-- Thread safety: _r funtions and detection
-
-- cross-compiling
-
-- open issues
-
-- bus factor, available tuits
-
-- what is our status regarding upstream dist
-
-- make test pass (twice)
-  after a make test, all passes and the commit(s) is/are pushed. Then the test fails on uconfig. What can we change to ease that situation
-
-- fix g++ failures for not-longdouble builds:
-```
-     v5.27.3-30-g011c35bc25  Configuration (common) -Dcc=g++
-     ----------- ---------------------------------------------------------
-     F F F F F F 
-     O O O O O O -Duse64bitall -Duselongdouble
-     F F F F F F -Duseithreads
-     O O O O O O -Duseithreads -Duse64bitall -Duselongdouble
-```
+See [[Configure]] for proposed sub-discussions and projects
 
 # Devel::PPPort
 
