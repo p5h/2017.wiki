@@ -1,22 +1,20 @@
-# Subjects
+# Cross-Compilation support
 
-## Cross-Compilation support
-
-## Threading and prototypes
+# Threading and prototypes
 
 * Thread safety: _r functions and (prototype) detection
 
-## Metaconfig maintenance
+# Metaconfig maintenance
 
 * what is our status regarding upstream dist
 
 * [the situation with Configure and metaconfig maintenance]
 
-## Open issues
+# Open issues
 
-## Bus factor, available tuits
+# Bus factor, available tuits
 
-## Safer updates
+# Safer updates
 
 * make test pass (twice)
 
