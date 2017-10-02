@@ -1,14 +1,14 @@
 # Cross-Compilation support
 
-# [the situation with Configure and metaconfig maintenance](https://github.com/p5h/2017/wiki/the-situation-with-Configure-and-metaconfig-maintenance)
-
-proposed by [Dominic Hargreaves](/dom)
-
 # Threading and prototypes
 
 * Thread safety: _r functions and (prototype) detection
 
 # Metaconfig maintenance
+
+* [the situation with Configure and metaconfig maintenance](https://github.com/p5h/2017/wiki/the-situation-with-Configure-and-metaconfig-maintenance)
+
+proposed by [Dominic Hargreaves](/dom)
 
 * what is our status regarding upstream dist
 
