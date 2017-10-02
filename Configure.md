@@ -12,9 +12,9 @@ proposed by [Dominic Hargreaves](/dom)
 
 * what is our status regarding upstream dist
 
-# Open issues
+* Bus factor, available tuits
 
-# Bus factor, available tuits
+# Open issues
 
 # Safer updates
 
