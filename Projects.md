@@ -5,7 +5,7 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 
 - [Todd Rinaldo](/toddr)
 
-# Configure
+# [[Configure]]
 
 - [Tux](/tux)
 - [Lukas Mai](/mauke)
