@@ -12,8 +12,6 @@ proposed by [Dominic Hargreaves](/dom)
 
 * what is our status regarding upstream dist
 
-* [the situation with Configure and metaconfig maintenance]
-
 # Open issues
 
 # Bus factor, available tuits
