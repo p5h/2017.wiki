@@ -128,6 +128,8 @@ decision-makers -- usually, but not always, CTOs -- about:
 - What could persuade them to use more Perl 5 in the future, especially
 for new projects.
 
+Here is a gist containing critical comments on the state of Perl 5 from a veteran Perl user: [https://gist.github.com/jkeenan/91bcc192b0d638c62368ce97e11cad90](Feedback from a veteran Perl user for discussion at 2017 Perl 5 Core Hackathon)
+
 I concede that even if we had this feedback from major users and had the core
 evolve to respond to that feedback, it might be too late for us to recover
 lost ground.  My impression is that, unlike in 1997 or 2007, in 2017 the
