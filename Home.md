@@ -8,6 +8,12 @@ Landing page for 2017 Hackathon
 * [[Catering]]
 * [[Travel Details]]
 
+# Daily Timetable
+* [[Day 1 - Thursday]]
+* [[Day 2 - Friday]]
+* [[Day 3 - Saturday]]
+* [[Day 4 - Sunday]]
+
 # Conference Events
 * [[Projects]]
 * [[Proposed Discussions]]
