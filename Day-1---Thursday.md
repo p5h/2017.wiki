@@ -1,3 +1,10 @@
+This is a suggested planning. Topics and hack sessions are not imposed, you are free to attend or not any items. 
+
+The idea is to be able to cover all the topics during these few days of the hackathon. It also gives the opportunity to people to participate in multiple discussions. 
+
+Unplanned discussions and hack sessions should also happen during the event.
+
+
 Time | Topic
 ------- | ----------------
 9 am  | 💬 Discussions
