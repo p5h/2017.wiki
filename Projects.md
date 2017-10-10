@@ -10,6 +10,7 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 - [Tux](/tux)
 - [Lukas Mai](/mauke)
 - [Niko Tyni](/ntyni), particularly cross compiling
+- [Aaron Crane](/arc)
 
 # OP checkers
 
