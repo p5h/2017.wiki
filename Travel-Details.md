@@ -13,6 +13,7 @@ Please sort by arrival time, so we can see who could travel together.
 ## Wednesday, October 11th (arrival time)
 
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 20 🛬 AMS 09:20
+* [Aaron Crane](/arc) KL 1282 🛬 AMS 15:45
 * [Ilmari](/ilmari) Thalys 9397 🚄 Amsterdam Centraal 16:42
 * [Lukas Mai](/mauke) ICE 124 🚄 Amsterdam Centraal 17:28
 * [Tux](/Tux) 🚗 somewhere between 17:00 and 18:00
@@ -22,6 +23,7 @@ Please sort by arrival time, so we can see who could travel together.
 # Departures
 
 ## Sunday, October 15th (departure time)
+* [Aaron Crane](/arc) KL 1289 🛫 AMS 16:35
 * [Tux](/Tux) 🚗 somewhere before diner
 
 ## Monday, October 16th (departure time)
