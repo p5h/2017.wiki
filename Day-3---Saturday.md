@@ -1,3 +1,6 @@
+**Venue:** [Booking.com Customer Service office in Sloterdijk. La
+Guardiacomplex, Building A, La Guardiaweg 64, 1043 DJ Amsterdam](https://www.google.nl/maps/place/Booking.com/@52.3873954,4.8346657,16z/data=!4m8!1m2!2m1!1sbooking.com+sloterdijk!3m4!1s0x0:0xc5a43345b8dfdbf1!8m2!3d52.3908943!4d4.8392402?hl=en)
+
 Time | Topic
 ------- | ----------------
 9 am  | 💬 Discussions - MetaConfig
