@@ -1,3 +1,5 @@
+**Venue:** [Spaces Vijzelstraat, Vijzelstraat 68, 1017 HL, Amsterdam](https://www.google.nl/maps/place/Spaces+Vijzelstraat/@52.3633989,4.8898036,17z/data=!3m1!4b1!4m5!3m4!1s0x47c609eb176a4151:0xdaabda628b34b9dd!8m2!3d52.3633989!4d4.8919923?hl=en)
+
 Time | Topic
 ------- | ----------------
 9 am  | 💬 Discussions - Can we have nice things? 
