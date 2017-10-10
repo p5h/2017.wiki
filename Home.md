@@ -7,6 +7,7 @@ Landing page for 2017 Hackathon
 * [[Budget]]
 * [[Catering]]
 * [[Travel Details]]
+* IRC: irc.perl.org #p5h
 
 # Daily Timetable
 * [[Day 1 - Thursday]]
