@@ -9,14 +9,13 @@ Unplanned discussions and hack sessions should also happen during the event.
 
 Time | Topic
 ------- | ----------------
-9 am  | 💬 Discussions
- ^   | 💬 Introduction p5h - planning / rules / spirit…. 
- ^   | 💬 Welcome 20/30 min
- ^   | 💬 What are our long term goals for the perl language ? 
+9 am  | 💬 Welcome 20/30 min
+ ^  | Introduction p5h - planning / rules / spirit…. 
+1:30 pm | 💬 Discussion - Github conversion
 11 am  | ⌨️ Hack session: ShortPV & COW
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
-1:30 pm | 💬 Discussion - Github conversion
+1:30 pm | 💬 What are our long term goals for the perl language ? 
 3 pm | ⌨️ Hack session: ShortPV & COW 
  ^  | ⌨️ Any other projects
 4 pm | 📚 Knowledge Sharing: MOP
