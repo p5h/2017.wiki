@@ -4,11 +4,11 @@ We would like to move the primary repo where perl is maintained (https://perl5.g
 
 # Advantages we hope to gain by this change:
 
-* More publicly accessible
-* Continuous integration is possible for both the branches as well as submitted pull requests.
+* The visibility of Perl 5 increases.
+    * More publicly accessible
+* Continuous integration is possible for both the primary branches as well as submitted pull requests.
 * Code review is available integrated into the pull request.
 * The repo is searchable and more easily indexed by search engines.
-* The visibility of Perl 5 increases.
 * Github comes with a ready made list of contributors which can submit patches without understanding the details of perlbug, git format-patch, etc.
 * More transparency on who is a listed committer.
 * Github projects 
@@ -21,13 +21,23 @@ We would like to move the primary repo where perl is maintained (https://perl5.g
 
 ## How do we comment on the pull from the mailing list?
 
-
-
 ## We might have merges in the tree if we use github
 
 ## Merge styles and conventions
 
 # Needed integration prior to switch.
+
+# Future enhancements possible but not a blocker for switch
+
+## Linter CI integration for pull requests
+
+There are certain changes we know need an automatic response from us. Things like:
+
+* Changing Configure.
+    * We would want to give a canned response to PRs which change this.
+* Altering anything in cpan/*
+    * Normally we would want to suggest the contributor get with the CPAN author.
+    * It is possible to automatically close the PR and re-open it in the CPAN author's github/RT when they submit a PR to p5p.
 
 # Github issues
 
