@@ -85,8 +85,8 @@ Alternative to tie
 * enter block phase
 
 ## Multi-variable foreach
-* ``` foreach my($c, $d, $e) (@array) {...}
-* ``` foreach my($c, $d, $e) (zip(((@array_c, @array_d, @array_e)))) {...}
+* foreach my($c, $d, $e) (@array) {...}
+* foreach my($c, $d, $e) (zip(((@array_c, @array_d, @array_e)))) {...}
 * Exists on CPAN.
 
 ## Built stuff
@@ -94,6 +94,8 @@ Alternative to tie
 * BigInt
 * BigFloat
 * say without feature
+* Try Catch built in.
+    * Proper error objects?
 
 ## Perl 6 Junctions
 
@@ -101,5 +103,11 @@ Alternative to tie
 
 ## Lazy Lists
 
+## Better tooling
+
+## Better debugger.
+
+## FFI in core
+* Python C types (FFI) for library interfaces so you don't need library type conversions.
 
 
