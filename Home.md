@@ -16,8 +16,6 @@ The address is: [La Guardiacomplex, Building A, La Guardiaweg 64 33-66 1043 DJ A
 
 10th floor, rooms Ukraine and Portugal.
 
-* [[Budget]]
-* [[Catering]]
 * [[Travel Details]]
 * IRC: irc.perl.org #p5h
 
