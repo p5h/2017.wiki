@@ -1,9 +1,10 @@
 Please add your name to any items you're interested in,
 also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-Discussions).
 
-# Building a better COW
+# Building a better COW + Short PVs
 
 - [Todd Rinaldo](/toddr)
+- [Nicolas R.](/atoomic)
 
 # [[Configure]]
 
@@ -15,8 +16,3 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 # OP checkers
 
 - [Lukas Mai](/mauke)
-
-# Short PVs
-
-- [Todd Rinaldo](/toddr)
-- [Nicolas R.](/atoomic)
