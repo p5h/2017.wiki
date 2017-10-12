@@ -24,6 +24,7 @@ This has been tried before for perl 5.8 and... 5.10 came 5 years later.
 * Concurrency
 * Promises / Async Await
 * Auto-paralleization
+* Threads!
 
 Java is cool.
 
