@@ -8,7 +8,7 @@ This has been tried before for perl 5.8 and... 5.10 came 5 years later.
 
 # Ideas
 
-## Subroutine Signatures
+## Subroutine Signatures - Dave working on it
 * Wants attributes on them
 * Not done.
 * Named parameters (hash passed to signature?) 
@@ -17,7 +17,7 @@ This has been tried before for perl 5.8 and... 5.10 came 5 years later.
     * Allows us to start reserving these behaviors.
 * Read only variables used from the original sub.
 
-## Asynchronous Perl
+## Asynchronous Perl - Working Group planned.
 
 The ability to write services / batch jobs that are performant and not hard to write.
 
@@ -74,10 +74,10 @@ Alternative to tie
 ## Unpack on streams
 * Reads data from file handle 
 
-## Don't #@$#%@$ Debian
-
 ## Minimum Perl 
 * Boot modules out of core.
+* make miniinstall
+* make perl5-dualinstall-devel
 
 ## Unambiguous syntax
 * Vickenty will provide examples.
