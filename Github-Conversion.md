@@ -6,7 +6,9 @@ We would like to move the primary repo where perl is maintained (https://perl5.g
 
 * The visibility of Perl 5 increases.
     * More publicly accessible
-* Continuous integration is possible for both the primary branches as well as submitted pull requests.
+* Continuous integration is possible.
+    * For both the repo and forked branches.
+    * Submitted pull requests.
 * Code review is available integrated into the pull request.
 * The repo is searchable and more easily indexed by search engines.
 * Github comes with a ready made list of contributors which can submit patches without understanding the details of perlbug, git format-patch, etc.
