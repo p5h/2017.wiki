@@ -97,8 +97,10 @@ Alternative to tie
 * BigInt
 * BigFloat
 * say without feature
+
+## A "Proper" exceptions system
 * Try Catch built in.
-    * Proper error objects?
+* Proper error objects?
 
 ## Perl 6 Junctions
 
