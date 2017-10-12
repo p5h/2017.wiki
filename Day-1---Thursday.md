@@ -12,7 +12,7 @@ Time | Topic
 9 am  | 💬 Welcome 20/30 min
  ^  | Introduction p5h - planning / rules / spirit…. 
 9:30 am | 💬 Discussion - Github conversion
-11 am  | ⌨️ Hack session: ShortPV & COW
+11:00 am  | ⌨️ Hack session: Configure
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
 1:30 pm | 💬 What are our long term goals for the perl language ? 
