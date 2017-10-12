@@ -8,6 +8,15 @@ This has been tried before for perl 5.8 and... 5.10 came 5 years later.
 
 # Ideas
 
+## Subroutine Signatures
+* Wants attributes on them
+* Not done.
+* Named parameters (hash passed to signature?) 
+    * Fail if one of the parameters is invalid.
+* Consensus on ALL future syntax (outline spec)
+    * Allows us to start reserving these behaviors.
+* Read only variables used from the original sub.
+
 ## Asynchronous Perl
 
 * Async
@@ -26,15 +35,6 @@ Java is cool.
 Alternative to tie 
 
 ## Full API for AV/SV alternative to tie.
-
-## Subroutine Signatures (Leon)
-* Wants attributes on them
-* Not done.
-* Named parameters (hash passed to signature?) 
-    * Fail if one of the parameters is invalid.
-* Consensus on ALL future syntax (outline spec)
-    * Allows us to start reserving these behaviors.
-* Read only variables used from the original sub.
 
 ## Custom keywords (Leon)
 * Incomplete and hard to do 
