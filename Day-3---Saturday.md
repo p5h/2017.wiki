@@ -5,7 +5,7 @@ Time | Topic
 ------- | ----------------
 9 am  | 💬 Discussions - MetaConfig
  ^ | 💬 Devel::PPPort 
-10:30 am  | ⌨️ Hack session: Configure
+10:30 am  | ⌨️ Hack session: ??
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
 1:30 pm | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
