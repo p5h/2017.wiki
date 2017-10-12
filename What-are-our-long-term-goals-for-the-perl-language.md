@@ -19,12 +19,14 @@ This has been tried before for perl 5.8 and... 5.10 came 5 years later.
 
 ## Asynchronous Perl
 
+The ability to write services / batch jobs that are performant and not hard to write.
+
 * Async
 * Non blocking communications 
 * Concurrency
 * Promises / Async Await
 * Auto-paralleization
-* Threads!
+* Cheap threads!
 
 Java is cool.
 
