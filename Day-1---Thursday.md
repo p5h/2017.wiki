@@ -15,7 +15,7 @@ Time | Topic
 11:00 am  | ⌨️ Hack session: Configure
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
-1:30 pm | 💬 What are our long term goals for the perl language ? 
+1:30 pm | 💬 [[What are our long term goals for the perl language]]
 3 pm | ⌨️ Hack session: ShortPV & COW 
  ^  | ⌨️ Any other projects
 4 pm | 📚 Knowledge Sharing: MOP
