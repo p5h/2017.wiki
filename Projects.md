@@ -6,6 +6,11 @@ also view [proposed discussions here](https://github.com/p5h/2017/wiki/Proposed-
 - [Todd Rinaldo](/toddr)
 - [Nicolas R.](/atoomic)
 
+# Github pull request support
+
+- [Todd Rinaldo](/toddr)
+- [Nicolas R.](/atoomic)
+
 # [[Configure]]
 
 - [Tux](/tux)
