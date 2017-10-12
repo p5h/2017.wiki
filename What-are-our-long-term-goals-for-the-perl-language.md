@@ -14,6 +14,7 @@ This has been tried before for perl 5.8 and... 5.10 came 5 years later.
 * Non blocking communications 
 * Concurrency
 * Promises / Async Await
+* Auto-paralleization
 
 Java is cool.
 
@@ -31,6 +32,9 @@ Alternative to tie
 * Not done.
 * Named parameters (hash passed to signature?) 
     * Fail if one of the parameters is invalid.
+* Consensus on ALL future syntax (outline spec)
+    * Allows us to start reserving these behaviors.
+* Read only variables used from the original sub.
 
 ## Custom keywords (Leon)
 * Incomplete and hard to do 
@@ -64,4 +68,38 @@ Alternative to tie
 
 ## Filename unicode
 
-##
+## Unpack on streams
+* Reads data from file handle 
+
+## Don't #@$#%@$ Debian
+
+## Minimum Perl 
+* Boot modules out of core.
+
+## Unambiguous syntax
+* Vickenty will provide examples.
+* Disable wantarray!
+* Provides opportunity for a better linter
+
+## Perl 6 style Phasors 
+* enter block phase
+
+## Multi-variable foreach
+* ``` foreach my($c, $d, $e) (@array) {...}
+* ``` foreach my($c, $d, $e) (zip(((@array_c, @array_d, @array_e)))) {...}
+* Exists on CPAN.
+
+## Built stuff
+* Scalar-List-Util stuff as built in keywords (parsed like grep)
+* BigInt
+* BigFloat
+* say without feature
+
+## Perl 6 Junctions
+
+## Warnings not in the default set
+
+## Lazy Lists
+
+
+
