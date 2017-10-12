@@ -11,7 +11,7 @@ Time | Topic
 ------- | ----------------
 9 am  | 💬 Welcome 20/30 min
  ^  | Introduction p5h - planning / rules / spirit…. 
-9:30 am | 💬 Discussion - Github conversion
+9:30 am | 💬 Discussion - [[Github Conversion]]
 11:00 am  | ⌨️ Hack session: Configure
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
