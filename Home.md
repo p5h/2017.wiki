@@ -23,6 +23,7 @@ The address is: [La Guardiacomplex, Building A, La Guardiaweg 64 33-66 1043 DJ A
 * [[Day 2 - Friday]]
 * [[Day 3 - Saturday]]
 * [[Day 4 - Sunday]]
+    * [Transit diversions Sun 15 Oct due to Amsterdam Marathon](https://en.gvb.nl/omleidingen/gepland/omleidingen-voor-en-tijdens-marathon)
 
 # Conference Events
 * [[Projects]]
