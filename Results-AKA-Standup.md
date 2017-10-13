@@ -41,6 +41,7 @@ Thursday, 2017-10-13
 * Discussing on %Config
     * Remove ccache from Config::Perl::V's signature call
     * Agreed on removing ccache from $Config{cc} but keep the path of the compiler (if any)
+* Release Config::Perl::V-0.29
 
 ## [Nicolas R](/atoomic)
 
