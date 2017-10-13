@@ -36,6 +36,7 @@ Thursday, 2017-10-13
     * Created a new developer group for this github repository, reducing the bus factor from 2 to 6
     * Tought the team about metaconfig basics
     * Agreed on generalizing tool invocation and location
+    * Update documentation
 * Discussing on %Config
     * Remove ccache from Config::Perl::V's signature call
     * Agreed on removing ccache from $Config{cc} but keep the path of the compiler (if any)
