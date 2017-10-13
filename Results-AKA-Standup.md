@@ -19,3 +19,12 @@ Thursday October 12
 
 ## [Sawyer](/xsawyerx)
 * Perldoc
+
+## [Lukas Mai](/mauke)
+Thursday, 2017-10-13
+- Discussion: moving the primary perl repo to github and using its pull requests
+- Learned a lot about Configure / metaconfig;  
+  Tux moved metaconfig primary repo to github;  
+  discussed config changes to metaconfig build scripts
+- Discussion: goals / vision for Perl
+- Discussion: MOP
