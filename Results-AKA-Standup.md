@@ -9,10 +9,12 @@ Thursday October 12
 * Talked with Dave Mitchell about Lazy Regexes
 * Hack session about improvements to COW
 * Stevan - MOP and discussions about how that'd be integrated into core.
+    * 
 * Found out that XPV uses an offset so it doesn't have to allocate space for stash, magic
     * We can improve B::C with this knowledge
-
+* 
 
 ## [Jim Keenan](/jkeenan)
 
-TK
+## [Sawyer](/xsawyerx)
+* Perldoc
