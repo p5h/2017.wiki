@@ -3,8 +3,8 @@ Guardiacomplex, Building A, La Guardiaweg 64, 1043 DJ Amsterdam](https://www.goo
 
 Time | Topic
 ------- | ----------------
-9 am  | 💬 Discussions - MetaConfig
- ^ | 💬 Devel::PPPort 
+9 am  | 💬 Devel::PPPort 
+ ^ | 💬 compiling perl with threads
 10:30 am  | ⌨️ Hack session: ??
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
