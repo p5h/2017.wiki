@@ -16,6 +16,7 @@ Thursday October 12
 * 
 
 ## [Jim Keenan](/jkeenan)
+- Made first commit to new metaconfig repository
 
 ## [Sawyer](/xsawyerx)
 * Perldoc
