@@ -18,8 +18,6 @@
 
 ________________________________
 cPanel
-
-cPanel
 * started perl 5.6 dependency on B::C
 * B::C working on 5.14 then stopped there for a while
 * current version 5.22 and 5.24
@@ -29,3 +27,53 @@ cPanel
 * about ~50 patches: most of them sent upstream 
 * 1060 cpan modules in a single git repo - custom yaml file + patches
 * tool for updating from CPAN
+
+________________________________
+Tux - HP-UX
+
+pro
+
+5.14.2
+/pro
+cc (HP C-ANSI-C)
+
+unthreaded	64all
+No old modules: -Dextra="none" -Dinc_verlion_list="none"
+
+csh=tcsh
+
+Add PROCURA modules
+Add a shipload of "useful" modules (DBI, DBD*, CSV*, Tk, ...)
+
+No test skipping, but (heavy) use of distroprefs (28 patches, 70 prefs)
+
+------------------------------------------------------------------------
+HP-UX
+
+whenever I have time
+http://mirrors.develooper.com/hpux/downloads.html
+
+10.20: 5.22.1
+11.00: 5.22.0
+11.11: 5.24.0
+11.23: 5.24.1
+11.31: 5.24.1
+
+/opt/perl32
+/opt/perl64	64all longdouble
+
+gcc
+
+threaded
+No old modules: -Dextra="none" -Dinc_verlion_list="none"
+
+csh=tcsh
+
+update *all* modules to current (including core)
+
+Add a shipload of "useful" modules (DBI, DBD*, CSV*, Tk, ...)
+
+32bit NO XML & SSL
+64bit XML, SSL
+
+No test skipping, but (heavy) use of distroprefs (28 patches, 70 prefs)
