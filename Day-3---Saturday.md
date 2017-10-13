@@ -8,7 +8,8 @@ Time | Topic
 10:30 am  | ⌨️ Hack session: ??
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
-1:30 pm | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
+1:30 pm | 📚 The plan for subroutine signatures?
+^ | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
 ^ | 💬 What Do We Want and Need from Smoke-Testing? 
 3 pm | ⌨️ Hack session: Lazy Regexp
  ^  | ⌨️ Any other projects
