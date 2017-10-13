@@ -3,7 +3,7 @@
 Time | Topic
 ------- | ----------------
 9 am  | 💬 Discussions - Can we have nice things? 
-10:30 am  | ⌨️ Hack session: OP checkers
+10:30 am  | ⌨️ Hack session: Open
  ^  | ⌨️ Any other projects
 ~12:30 pm   | 🍴 Lunch break
 1:30 pm | 💬 Discussion - Making the code more hackable
