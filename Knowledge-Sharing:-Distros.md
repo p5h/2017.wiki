@@ -237,3 +237,36 @@ Add a shipload of "useful" modules (DBI, DBD*, CSV*, Tk, ...)
 64bit XML, SSL
 
 No test skipping, but (heavy) use of distroprefs (28 patches, 70 prefs)
+
+----
+
+Debian
+5.14 LTS
+5.20 supported 1 year Old Stable
+5.24 - 
+5.26 - 
+
+Up to date - every 2 years? 5.28 for next release.
+
+50 Patches against perl - https://sources.debian.net/src/perl/5.26.0-5/debian/patches/
+* Many old patches.
+* Fixes are upstreamable
+* All fixes are upstream in 5.26 except dual life.
+* Some dual life modules have a separate package
+* Building on 12 architectures + more unofficial ones.
+    * https://buildd.debian.org/status/package.php?p=perl
+* Configure with threading and 64bitint
+* Perl split into multiple packages 
+* /usr/bin/perl linked statically against libperl (not libperl.so)
+* perl-doc package for all man pages and pod files.
+* Cannot have multiple versions of perl installed at the same time
+    * Perl is very integral to Debian
+* 200 open bugs about perl
+    * Some ill defined
+    * Some wishlist / bugs 
+    * Banned from CPAN folks
+
+## CPAN
+* Separate team. 100 contributors
+* non-arch packages only built on one platform.
+* 3500 Debian packages
