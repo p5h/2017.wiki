@@ -16,7 +16,6 @@
 * Moving to 5.24 now Then 5.26 later.
     * Plan to be 1 version behind.
 
-<details> <summary>Click to expand</summary>
 ```
 $ perl -V
 Summary of my perl5 (revision 5 version 18 subversion 2) configuration:
@@ -68,7 +67,6 @@ Characteristics of this binary (from libperl):
     /usr/local/booking-perl/5.18.2/site/lib
     /usr/local/booking-perl/5.18.2/lib
 ```
-</details>
 
 ________________________________
 cPanel
