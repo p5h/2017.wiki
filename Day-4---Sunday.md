@@ -10,3 +10,6 @@ Time | Topic
 1:30 pm | 💬 Discussions / ⌨️ Hack session
 4 pm | 📚 Closing
 ~5 pm | 🔚 End Of Day
+
+other topics:
+* compiling perl with or without threads
