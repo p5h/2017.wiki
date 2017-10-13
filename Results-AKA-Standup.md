@@ -37,6 +37,7 @@ Thursday, 2017-10-13
     * Tought the team about metaconfig basics
     * Agreed on generalizing tool invocation and location
     * Update documentation
+* Remove ccache from $Config{cc}
 * Discussing on %Config
     * Remove ccache from Config::Perl::V's signature call
     * Agreed on removing ccache from $Config{cc} but keep the path of the compiler (if any)
