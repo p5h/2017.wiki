@@ -39,3 +39,13 @@ Thursday, 2017-10-13
 * Discussing on %Config
     * Remove ccache from Config::Perl::V's signature call
     * Agreed on removing ccache from $Config{cc} but keep the path of the compiler (if any)
+
+## [Nicolas R](/atoomic)
+
+Thursday October 12
+* github discussion
+* ccache removal from Config, and potential interest of using it for our build
+* Lazy Regexes idea
+* exchange about merging COW from Yves and shortPV from Dave
+* Stevan - MOP and discussions about how that'd be integrated into core.
+* B::C attempt to cleat the extra _<* entries in main stash
