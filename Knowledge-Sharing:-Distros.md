@@ -18,3 +18,14 @@
 
 ________________________________
 cPanel
+
+cPanel
+* started perl 5.6 dependency on B::C
+* B::C working on 5.14 then stopped there for a while
+* current version 5.22 and 5.24
+* multiple Configure options...
+* ship perl in a non default location: /usr/local/cpanel/3rdparty/perl/5XX/
+* can install more than one version at the same time
+* about ~50 patches: most of them sent upstream 
+* 1060 cpan modules in a single git repo - custom yaml file + patches
+* tool for updating from CPAN
