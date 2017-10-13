@@ -12,8 +12,7 @@ We will in the 5th floor, room "Destination".
 
     * During the weekend (Saturday and Sunday) we're in the Booking.com
 Customer Service office in Sloterdijk. 
-The address is: [La Guardiacomplex, Building A, La Guardiaweg 64 33-66 1043 DJ Amsterdam](https://www.google.nl/maps/place/Booking.com/@52.3873954,4.8346657,16z/data=!4m8!1m2!2m1!1sbooking.com+sloterdijk!3m4!1s0x0:0xc5a43345b8dfdbf1!8m2!3d52.3908943!4d4.8392402?hl=en)
-
+The address is: [La Guardiacomplex, Building A, La Guardiaweg 64 33-66 1043 DJ Amsterdam](https://www.google.nl/maps/place/Booking.com/@52.3873954,4.8346657,16z/data=!4m8!1m2!2m1!1sbooking.com+sloterdijk!3m4!1s0x0:0xc5a43345b8dfdbf1!8m2!3d52.3908943!4d4.8392402?hl=en). 
 10th floor, rooms Ukraine and Portugal.
 
 * [[Travel Details]]
