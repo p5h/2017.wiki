@@ -7,7 +7,6 @@ Time | Topic
 11 am  | 💬 Devel::PPPort 
  ^ | 💬 compiling perl with threads
 ~12:30 pm   | 🍴 Lunch break
-
 1:30 pm | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
 ^ | 💬 What Do We Want and Need from Smoke-Testing? 
 3 pm | ⌨️ Hack session: Lazy Regexp
