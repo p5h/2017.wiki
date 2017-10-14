@@ -4,7 +4,7 @@ Guardiacomplex, Building A, La Guardiaweg 64, 1043 DJ Amsterdam](https://www.goo
 Time | Topic
 ------- | ----------------
 10 am | 📚 [[The plan for subroutine signatures?]]
-11 am  | 💬 Devel::PPPort 
+11:40 am  | 💬 Devel::PPPort 
 ~12:30 pm   | 🍴 Lunch break
 1:30 pm | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
 ^ | 💬 What Do We Want and Need from Smoke-Testing? 
