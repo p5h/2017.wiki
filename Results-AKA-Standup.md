@@ -59,3 +59,7 @@ Friday 13:
 * check impact of recent hash split strategy change ( fill ratio = 0.666 ) and split on conflict with cPanel source code
 * swashnew / invlist 
 * distro 
+
+Saturday 14:
+* rebase cPanel patches on blead - https://github.com/p5h/perl5demo/pull/11
+* signature discussion 
