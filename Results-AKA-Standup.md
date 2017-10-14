@@ -51,6 +51,12 @@ Friday, 2017-10-14
     * Agreed on removing ccache from $Config{cc} but keep the path of the compiler (if any)
 * Release Config::Perl::V-0.29
 * Many discussions
+* HP-UX 11.11
+    * Rebuilt kernel with a higher data segsize limit and restart smokes
+* AIX
+    * Clean up full disk
+    * Restore remote access for Karl
+    * Fix hints for g++
 
 ## [Nicolas R](/atoomic)
 
