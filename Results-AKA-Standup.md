@@ -56,7 +56,7 @@ Friday, 2017-10-14
 * AIX
     * Clean up full disk
     * Restore remote access for Karl
-    * Fix hints for g++
+    * Fix hints for g++ (thanks to [Karl](/khw) for spotting)
 
 ## [Nicolas R](/atoomic)
 
