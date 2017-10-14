@@ -57,6 +57,7 @@ Friday, 2017-10-14
     * Clean up full disk
     * Restore remote access for Karl
     * Fix hints for g++ (thanks to [Karl](/khwilliamson) for spotting)
+    * Fix hints for perl.exp
 
 ## [Nicolas R](/atoomic)
 
