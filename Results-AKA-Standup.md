@@ -52,3 +52,10 @@ Thursday October 12
 * exchange about merging COW from Yves and shortPV from Dave
 * Stevan - MOP and discussions about how that'd be integrated into core.
 * B::C attempt to cleat the extra _<* entries in main stash
+
+Friday 13:
+* can we have nice things talk
+* investigate the id of using a cache for the hash of the hardcoded strings: prototype use gv_fetchpvs_hashed instead of gv_fetchpvs with enum...
+* check impact of recent hash split strategy change ( fill ratio = 0.666 ) and split on conflict with cPanel source code
+* swashnew / invlist 
+* distro 
