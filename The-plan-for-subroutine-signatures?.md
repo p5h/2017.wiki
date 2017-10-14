@@ -67,8 +67,27 @@ return, exit, fork ???
 die ok
 exit ok
 
+```perl
+my $x //= do { return } # should not this by my $x // return;
+my $y ...
+
+sub f ($a = do { goto C }, $b = {$saw_b = 1 }, $c = do { goto MAIN }) { ... }
+
+```
+
 swap attributes and signature? (or allow in either position?)
 
-a pluggable signature API?
+```perl
+   sub f :method (...)
+   sub f (...) :method <== we prefer this
+```
 
-introspection API
+* a pluggable signature API? 
+=> No
+
+* introspection API
+
+  we like a RO view from the outside
+
+
+* Named parameters
