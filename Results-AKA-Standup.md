@@ -40,14 +40,17 @@ Friday, 2017-10-14
 * Metaconfig
     * Moved metaconfig git repository to github
     * Created a new developer group for this github repository, reducing the bus factor from 2 to 6
-    * Tought the team about metaconfig basics
+    * Taught the team about metaconfig basics
     * Agreed on generalizing tool invocation and location
     * Update documentation
+    * Try to lead/steer the new group :)
+    * Finish memrchr integration
 * Remove ccache from $Config{cc}
 * Discussing on %Config
     * Remove ccache from Config::Perl::V's signature call
     * Agreed on removing ccache from $Config{cc} but keep the path of the compiler (if any)
 * Release Config::Perl::V-0.29
+* Many discussions
 
 ## [Nicolas R](/atoomic)
 
