@@ -58,7 +58,7 @@ Friday 13:
 * investigate the id of using a cache for the hash of the hardcoded strings: prototype use gv_fetchpvs_hashed instead of gv_fetchpvs with enum...
 * check impact of recent hash split strategy change ( fill ratio = 0.666 ) and split on conflict with cPanel source code
 * swashnew / invlist 
-* how to promote CORE hacking - challenge idea with pm groups ? - need to regroup with @sawyer on the topic
+* how to promote CORE hacking - challenge idea with pm groups ? - need to regroup with [Sawyer](/sawyer) on the topic
 * distro 
 
 
