@@ -51,8 +51,9 @@ sub foo($self, $x?, ?$is_x, $bet = 1) {
 
 ```
 sub foo($self, $x? : passed($is_x), $bet = 1) { ... }
+```
 
-should sub fo ($x,$y) croak rather than warn ? => should croak
+should `sub fo ($x,$y)` croak rather than warn ? => should croak
 
 are earlier vars assigned to and visible to later default blocks ? => yes
 
