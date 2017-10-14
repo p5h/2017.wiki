@@ -3,7 +3,7 @@ Guardiacomplex, Building A, La Guardiaweg 64, 1043 DJ Amsterdam](https://www.goo
 
 Time | Topic
 ------- | ----------------
-10 am | 📚 The plan for subroutine signatures?
+10 am | 📚 [[The plan for subroutine signatures?]]
 11 am  | 💬 Devel::PPPort 
  ^ | 💬 compiling perl with threads
 ~12:30 pm   | 🍴 Lunch break
