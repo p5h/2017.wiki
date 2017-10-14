@@ -14,6 +14,8 @@ Time | Topic
 ~5 pm | 🔚 End Of Day
 
 other topics:
-* compiling perl with or without threads
-* 📚 The plan for subroutine signatures?
-* session to go through all patches: Debian, cPanel, ... quick review session
+* ✓ compiling perl with or without threads
+* ✓ 📚 The plan for subroutine signatures?
+* ✓ session to go through all patches: Debian, cPanel, ... quick review session
+
+not discussed yet:
