@@ -14,8 +14,14 @@ Time | Topic
 ~5 pm | 🔚 End Of Day
 
 other topics:
-* ✓ compiling perl with or without threads
-* ✓ 📚 The plan for subroutine signatures?
-* ✓ session to go through all patches: Debian, cPanel, ... quick review session
 
-not discussed yet:
+not already discussed:
+* 📚 Knowledge Sharing: How do we share important changes publicly
+* 📚 Primer on Security and Value of Fuzzing
+* 📚 Can Our Locales Handling Be Used in Perl 5 Advocacy?
+
+already discussed:
+✓ compiling perl with or without threads
+✓ 📚 The plan for subroutine signatures?
+✓ session to go through all patches: Debian, cPanel, ... quick review session
+
