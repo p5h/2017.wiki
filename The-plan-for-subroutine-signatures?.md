@@ -21,6 +21,7 @@ copy verses alias ( verses ro) and/or refalias
 ```
 	is rw;
 	is OTHER;
+        maybe :const makes a RO copy
 ```
 
 :attributes
