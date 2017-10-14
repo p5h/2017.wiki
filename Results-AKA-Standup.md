@@ -23,7 +23,7 @@ Thursday October 12
 
 ## [Lukas Mai](/mauke)
 
-Thursday, 2017-10-13
+Thursday, 2017-10-12
 - Discussion: moving the primary perl repo to github and using its pull requests
 - Learned a lot about Configure / metaconfig;  
   Tux moved metaconfig primary repo to github;  
@@ -31,10 +31,19 @@ Thursday, 2017-10-13
 - Discussion: goals / vision for Perl
 - Discussion: MOP
 
-Friday, 2017-10-14
+Friday, 2017-10-13
 - Hacked on bin/mlint in metaconfig; partial rewrite in perl5
 - Found bugs and submitted patches to upstream metaconfig
 - Fixed (most) gcc 7 warnings in core perl, especially implicit fallthrough
+
+Saturady, 2017-10-14
+- Cleaned up fallout from attempted gcc 7 warnings fix; found better solution (with dmq)
+- Removed warnings from ext/SDBM_File and deleted an old unused file
+- Discussion: smoke testing blead
+- Discussion: subroutine signatures
+- Discussion: cPanel/Debian core patches
+- Reviewed parts of arc's "assume C89" branch
+- Tried (fruitlessly) to track down the source of a spurious gcc -Wclobber warning for S_fold_constants
 
 ## [Tux](/Ttux)
 * Metaconfig
