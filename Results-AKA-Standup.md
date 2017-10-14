@@ -22,6 +22,7 @@ Thursday October 12
 * Perldoc
 
 ## [Lukas Mai](/mauke)
+
 Thursday, 2017-10-13
 - Discussion: moving the primary perl repo to github and using its pull requests
 - Learned a lot about Configure / metaconfig;  
@@ -29,6 +30,11 @@ Thursday, 2017-10-13
   discussed config changes to metaconfig build scripts
 - Discussion: goals / vision for Perl
 - Discussion: MOP
+
+Friday, 2017-10-14
+- Hacked on bin/mlint in metaconfig; partial rewrite in perl5
+- Found bugs and submitted patches to upstream metaconfig
+- Fixed (most) gcc 7 warnings in core perl, especially implicit fallthrough
 
 ## [Tux](/Ttux)
 * Metaconfig
