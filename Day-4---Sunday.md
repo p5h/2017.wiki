@@ -22,6 +22,8 @@ not already discussed:
 
 already discussed:
 ✓ compiling perl with or without threads
+
 ✓ 📚 The plan for subroutine signatures?
+
 ✓ session to go through all patches: Debian, cPanel, ... quick review session
 
