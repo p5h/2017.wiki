@@ -23,3 +23,9 @@ copy verses alias ( verses ro) and/or refalias
 	is OTHER;
 ```
 
+:attributes
+```perl
+    my $x :shared;
+```
+
+using $foo? as shortcut for $foo=undef and $? for $=
