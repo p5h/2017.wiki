@@ -5,9 +5,9 @@ Time | Topic
 ------- | ----------------
 10 am | 📚 [[The plan for subroutine signatures?]]
 11:40 am  | 💬 Devel::PPPort 
+12:00 pm | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
 ~12:30 pm   | 🍴 Lunch break
-1:30 pm | 💬 Discussions - Need for t/porting/customised.t and improvements to sync-with-cpan
-^ | 💬 What Do We Want and Need from Smoke-Testing? 
+1:30 pm | 💬 What Do We Want and Need from Smoke-Testing? 
  ^ | 💬 compiling perl with threads
 3 pm | ⌨️ Hack session: Lazy Regexp
  ^  | ⌨️ Any other projects
