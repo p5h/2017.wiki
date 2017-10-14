@@ -47,3 +47,27 @@ sub foo($self, $x?, ?$is_x, $bet = 1) {
 }
 
 ```
+
+
+```
+sub foo($self, $x? : passed($is_x), $bet = 1) { ... }
+
+should sub fo ($x,$y) croak rather than warn ? => should croak
+
+are earlier vars assigned to and visible to later default blocks ? => yes
+
+goto into def expr or out of def expr
+   undefined behaviour
+   croak at compile of easy to do so
+   may well croak at runtime with 'cannot find label' even if it can ditto next, redo last.
+
+
+return, exit, fork ???
+die ok
+exit ok
+
+swap attributes and signature? (or allow in either position?)
+
+a pluggable signature API?
+
+introspection API
