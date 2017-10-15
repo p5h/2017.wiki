@@ -8,6 +8,8 @@ To be defined, at this point topics and discussions need to be defined
 Time | Topic
 ------- | ----------------
 9 am  | 💬 Discussions / ⌨️ Hack session
+ ^  |  📚 Primer on Security and Value of Fuzzing
+ ^  |  📚 Can Our Locales Handling Be Used in Perl 5 Advocacy?
 ~12:30 pm   | 🍴 Lunch break
 1:30 pm | 💬 Discussions / ⌨️ Hack session
 4 pm | 📚 Closing
