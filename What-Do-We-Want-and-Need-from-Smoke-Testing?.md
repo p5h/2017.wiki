@@ -63,3 +63,65 @@ Well, what I, at least, think we need is a way to address the three bullet-point
 ## Where Do We Go From Here?
 
 To be discussed.
+
+
+**_SUMMARY OF DISCUSSION_**
+
+This topic was discussed at the hackathon on Saturday, October 14.
+
+[Link to slides prepared by Jim Keenan for this discussion](http://thenceforward.net/perl/talks/core-hackathon-smoke-testing-201710/index.html)
+
+**ACTION ITEM:** Do we want to restore Jenkins?  Albeit, perhaps, only with Linux
+non-threaded and threaded build?
+
+**_RECOMMENDATION:_** It was agreed that we need a testing rig which functions as an
+early warning system for build or test failures which a committer failed to
+detect before pushing.  This rig should be very simple -- probably just Linux
+non-threaded and threaded builds.  We will first explore a Travis
+configuration which performs these build and reports failures to perl5-porters
+mailing list.
+
+**ACTION ITEM:** Do we want to get more automated smoke testing of branches (other
+than blead)?
+
+**_RECOMMENDATION:_** Yes, we do want to get more automated smoke testing of
+non-blead branches.  We will first explore whether this can be done with a
+Travis configuration.
+
+**ACTION ITEM:** Do we want to discourage sending smoke reports to p5p list?
+
+**_RECOMMENDATION:_** Yes.  Jim Keenan will prepare a message, to be reviewed by
+Tux, which will be sent to those smoke-testers sending reports to
+perl5-porters.  That message will recommend that the testers upgrade to the
+latest version of Test::Smoke and unset the configuration option which directs
+mail to perl5-porters.
+
+**ACTION ITEM:** What priority do we attach to getting smoke reports from Darwin
+and Windows?
+
+**_RECOMMENDATION:_** Due to a shortage of human resources skilled in addressing
+problems on these operating systems, we haven't been able to respond to the
+very few reports we actually receive.  Mauke reported that he has tried to
+perform smoke testing with a Strawberry Perl but has experienced build
+failures.  Since the Strawberry Perl team evidently have had success in this
+area, we will first attempt to communicate with them to get a successful smoke
+rig on that implementation.
+
+**ACTION ITEM:** Do we want an "offical" BBC testing platform?  All of CPAN?
+Prioritize top distros from CPAN River?
+
+**_RECOMMENDATION:_** It was felt that Perl 5 Porters should explore additional ways
+to obtain BBC failure data and respond thereto.  It was suggested that we see
+whether we can explore the data which CPANtesters.org collects on tests of
+CPAN libraries against the monthly development releases of Perl and leverage
+our efforts upon that data.  Jim Keenan has initiated that exploration with a
+message to the cpan-testers-discuss mailing list (see
+https://www.nntp.perl.org/group/perl.cpan.testers.discuss/2017/10/msg4172.html).
+
+**ACTION ITEM:** Do we want/need a tertiary test suite?
+
+**_RECOMMENDATION:_** A task force of four participants (Jim K, Eric H, Dominic H,
+Niko T) has been formed which will develop a pilot program which will (a)
+identify no more than five open-source programs in Debian Linux which are
+dependent on Perl; and (b) run those programs' own test suites against monthly
+development releases of Perl.
