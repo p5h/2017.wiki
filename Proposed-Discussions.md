@@ -12,7 +12,7 @@ See separate page: [[What Can We Do to Reduce Obstacles to the Use of Perl 5?]];
 
 # Primer on Security and Value of Fuzzing
 
-See separate page: [[Primer on Security and Value of Fuzzing]]; proposed by [Jim Keenan](/jkeenan)
+See separate page: [[Primer on Security and Value of Fuzzing]]; proposed by [Jim Keenan](/jkeenan).  See that page for Summary of Discussion.
 
 # Need for t/porting/customised.t and improvements to sync-with-cpan
 
@@ -29,11 +29,11 @@ My understanding is that this is used by the `sync-with-cpan` tool which then us
 
 # Can Our Locales Handling Be Used in Perl 5 Advocacy?
 
-See separate page: [[Can Our Locales Handling Be Used in Perl 5 Advocacy?]]; proposed by [Jim Keenan](/jkeenan)
+See separate page: [[Can Our Locales Handling Be Used in Perl 5 Advocacy?]]; proposed by [Jim Keenan](/jkeenan).  See that page for Summary of Discussion.
 
 # What Do We Want and Need from Smoke-Testing?
 
-See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by [Jim Keenan](/jkeenan)
+See separate page: [[What Do We Want and Need from Smoke-Testing?]]; proposed by [Jim Keenan](/jkeenan).  See that page for Summary of Discussion.
 
 # Configure
 
