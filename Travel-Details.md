@@ -27,9 +27,9 @@ Please sort by arrival time, so we can see who could travel together.
 * [Tux](/Tux) 🚗 somewhere before diner
 
 ## Monday, October 16th (departure time)
+* [Jim Keenan](/jkeenan) DL Flight 49 🛫 AMS 10:30
 * [Lukas Mai](/mauke) ICE 123 🚄 Amsterdam Centraal 10:37
 * [Todd](/toddr), [Nick](/bdraco), [Nicholas](/atoomic) UA Flight 21 🛫 AMS 11:05
 * [Ilmari](/ilmari) Thalys 9346 🚄 Amsterdam Centraal 12:17
-* [Jim Keenan](/jkeenan) DL Flight 49 🛫 AMS 13:10
 * [Niko Tyni](/ntyni) KL 1169 🛫 AMS 14:00
 * [Dominic Hargreaves](/jmdh) KL 1021 🛫 AMS 15:50
