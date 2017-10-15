@@ -35,6 +35,7 @@ Friday, 2017-10-13
 - Hacked on bin/mlint in metaconfig; partial rewrite in perl5
 - Found bugs and submitted patches to upstream metaconfig
 - Fixed (most) gcc 7 warnings in core perl, especially implicit fallthrough
+- Disabled running t/porting/bench.t if a broken callgrind is detected
 
 Saturady, 2017-10-14
 - Cleaned up fallout from attempted gcc 7 warnings fix; found better solution (with dmq)
