@@ -62,11 +62,14 @@ Saturady, 2017-10-14
 * Many discussions
 * HP-UX 11.11
     * Rebuilt kernel with a higher data segsize limit and restart smokes
+    * Analyze smoke reports and new status after new kernel
 * AIX
     * Clean up full disk
     * Restore remote access for Karl
     * Fix hints for g++ (thanks to [Karl](/khwilliamson) for spotting)
     * Fix hints for perl.exp
+    * Fix smoke issue (with Karl)
+    * Check Aaron's C89 changes
 
 ## [Nicolas R](/atoomic)
 
