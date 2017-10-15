@@ -24,7 +24,7 @@ Please sort by arrival time, so we can see who could travel together.
 
 ## Sunday, October 15th (departure time)
 * [Aaron Crane](/arc) KL 1289 🛫 AMS 16:35
-* [Tux](/Tux) 🚗 somewhere before diner
+* [Tux](/Tux) 🚗 somewhere before dinner
 
 ## Monday, October 16th (departure time)
 * [Jim Keenan](/jkeenan) DL Flight 49 🛫 AMS 10:30
