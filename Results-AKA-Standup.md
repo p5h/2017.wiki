@@ -37,14 +37,21 @@ Friday, 2017-10-13
 - Fixed (most) gcc 7 warnings in core perl, especially implicit fallthrough
 - Disabled running t/porting/bench.t if a broken callgrind is detected
 
-Saturady, 2017-10-14
+Saturday, 2017-10-14
 - Cleaned up fallout from attempted gcc 7 warnings fix; found better solution (with dmq)
 - Removed warnings from ext/SDBM_File and deleted an old unused file
 - Discussion: smoke testing blead
 - Discussion: subroutine signatures
 - Discussion: cPanel/Debian core patches
 - Reviewed parts of arc's "assume C89" branch
-- Tried (fruitlessly) to track down the source of a spurious gcc -Wclobber warning for S_fold_constants
+- Tried (fruitlessly) to track down the source of a spurious gcc `-Wclobber` warning for `S_fold_constants`
+
+Sunday, 2017-10-15
+- Read more mlint code
+- Discussion: Debian core patches
+- Discussion: maintenance, the votes system, clean history and perldelta
+- Discussion: Unicode, UTF-8
+- Submitted pull request for new metaconfig probe (for `__builtin_add_overflow`, etc)
 
 ## [Tux](/Ttux)
 * Metaconfig
