@@ -12,6 +12,4 @@ Time | Topic
 3 pm | ⌨️ Hack session: Lazy Regexp
  ^  | ⌨️ Any other projects
 4 pm | 📚 Knowledge Sharing: How do we share important changes publicly
- ^  |  📚 Primer on Security and Value of Fuzzing
- ^  |  📚 Can Our Locales Handling Be Used in Perl 5 Advocacy?
 ~5 pm | 🔚 End Of Day
