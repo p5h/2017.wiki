@@ -101,3 +101,20 @@ Friday 13:
 Saturday 14:
 * rebase cPanel patches on blead - https://github.com/p5h/perl5demo/pull/11
 * signature discussion 
+
+## [Niko Tyni](/ntyni) 
+
+* metaconfig
+  * discussions on moving the code to github with Tux et al.
+  * several pull requests to the new github repository, mainly working on reducing the diff of probe units against dist upstream
+  * included the metaconfig code in the Debian perl source package (version 5.26.1-1) and ensure that Configure regeneration works, resolving a longstanding 'missing source' issue - https://tracker.debian.org/news/879634
+
+* perldoc and pagers: discussed the issue status and history with Sawyer, implemented a related (possibly temporary) fix in Debian for https://bugs.debian.org/870340
+
+* participated in the "knowledge sharing / distros" discussion, giving a (moderately detailed) overview of the perl packaging in Debian
+
+* presented the current status of Debian perl modifications, resulting in fruitful discussions on how to best fix them upstream so that the patches will not be necessary. Separate tickets will be filed based on this for detailed discussions. 
+
+* discussed File-Path CVE-2017-6512 backported fixes with Jim Keenan to help with possible maint-* backports
+
+* discussed "Downstream Testing of Blead" with Jim et al.
