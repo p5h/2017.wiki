@@ -118,3 +118,22 @@ Saturday 14:
 * discussed File-Path CVE-2017-6512 backported fixes with Jim Keenan to help with possible maint-* backports
 
 * discussed "Downstream Testing of Blead" with Jim et al.
+
+## [Dominic Hargreaves](/jmdh)
+
+* Participated in discussion about the benefits of moving to github
+* metaconfig
+  * Learnt about how metaconfig is used and joined new maintenance team
+  * Improved documentation and tooling to be more usable
+  * Helped to clarify the update policy for Configure (updated Porting/pumpkin.pod and related documentation)
+* Participated in distros knowledge sharing from the Debian perspective
+* Proposed a facility for packagers to skip some tests that get in the way
+  * this lets Debian drop three local patches
+* Participated in review of Debian patches and recorded actions (to follow on wiki)
+* discussed File-Path CVE-2017-6512 backported fixes with Jim Keenan to help with possible maint-* backports
+* Advised on licensing considerations for new metaconfig units
+* Participated in smoke testing and tertiary testing discussion (can Debian
+  help with this?)
+* Participated in security disclosure process discussion
+* Worked on Configure related fixes in Debian with Niko (communication, patch review)
+* Prepared and released perl 5.26.1 package for Debian
