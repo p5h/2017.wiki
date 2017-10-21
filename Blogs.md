@@ -5,3 +5,6 @@ At the end of all blog posts, please thank the sponsors. A markdown or html list
 [[markdown|Blog Sponsors markdown]]
 [[html|Blog Sponsors html]]
 
+---
+
+- http://blogs.perl.org/users/mauke/2017/10/automated-testing-on-windows-with-appveyor.html
