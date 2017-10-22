@@ -19,7 +19,9 @@ Thursday October 12
 - Made first commit to new metaconfig repository
 
 ## [Sawyer](/xsawyerx)
-* Perldoc
+* Discussions: Github, MOP, goals/vision for Perl, smoke testing and blead, subroutine signatures, votes system, Unicode and safer utf8 layer, promoting more hackers on core, Linux distro testing, company-specific patches, security disclosure process, probably more.
+* Helped review patches from cPanel and Debian
+* Reviewed Perldoc on macOS issue
 
 ## [Lukas Mai](/mauke)
 
