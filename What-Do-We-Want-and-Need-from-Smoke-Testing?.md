@@ -75,7 +75,7 @@ This topic was discussed at the hackathon on Saturday, October 14.
 non-threaded and threaded build?
 
 **_RECOMMENDATION:_** It was agreed that we need a testing rig which functions as an
-early warning system for build or test failures which a committer failed to
+early warning system for build or test failures where a committer failed to
 detect before pushing.  This rig should be very simple -- probably just Linux
 non-threaded and threaded builds.  We will first explore a Travis
 configuration which performs these build and reports failures to perl5-porters
