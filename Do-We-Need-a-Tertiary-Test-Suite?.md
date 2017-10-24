@@ -77,3 +77,13 @@ To be discussed.
 ## Bonus: how can we improve the primary and secondary test suite ?
 
 To be discussed.
+
+**_SUMMARY OF DISCUSSION_**
+
+**ACTION ITEM:** Do we want/need a tertiary test suite?
+
+**_RECOMMENDATION:_** A task force of four participants (Jim K, Eric H, Dominic H,
+Niko T) has been formed which will develop a pilot program which will (a)
+identify no more than five open-source programs in Debian Linux which are
+dependent on Perl; and (b) run those programs' own test suites against monthly
+development releases of Perl.
